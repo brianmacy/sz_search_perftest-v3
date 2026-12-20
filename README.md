@@ -1,5 +1,8 @@
 # sz_search_perftest
 
+> **Archived.** This example is for the Senzing® SDK v3. For v4, use [sz_search_perftest-v4](https://github.com/brianmacy/sz_search_perftest-v4).
+
+
 # Overview
 Simple parallel JSON data processor using the Senzing API and is meant to provide developers with a simple starting point for a simple, scalable search.
 
